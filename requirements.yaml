@@ -1,0 +1,23 @@
+packages:
+  "react-markdown": "Render markdown in AI responses"
+  "remark-gfm": "Markdown tables and features"
+  "remark-math": "Parse math in markdown"
+  "rehype-katex": "Render math in markdown"
+  "katex": "Math rendering styles"
+  "framer-motion": "Animations for chat bubbles and UI transitions"
+  "lucide-react": "Icons"
+  "date-fns": "Date formatting for chat history"
+  "clsx": "Class merging"
+  "tailwind-merge": "Tailwind class merging"
+
+images:
+  - path: "artifacts/neet-jee-solver/public/images/logo.png"
+    description: "A clean, modern, minimal geometric logo representing an atom or a brain intersecting with a graduation cap. Professional deep blue and purple gradient on a transparent background."
+    aspect_ratio: "1:1"
+  - path: "artifacts/neet-jee-solver/public/images/hero-bg.png"
+    description: "Abstract dark mode gradient mesh background with deep rich indigo, purple, and midnight blue tones. Soft subtle glowing light leaks, very professional and modern, suitable for a dark theme app background."
+    aspect_ratio: "16:9"
+
+notes:
+  - Using manual fetch and ReadableStream for SSE as per implementation notes.
+  - Adding a custom hidden prefix to messages to pass Exam Mode and Subject to the AI without requiring backend schema changes.
